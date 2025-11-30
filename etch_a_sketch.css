@@ -1,0 +1,18 @@
+
+
+#container {
+  display: flex;
+  flex-wrap: wrap;     /* allows items to move to new rows */
+  width: 960px;
+  height: 960px;
+  justify-content: center; /* optional: center horizontally */
+  align-items: center;     /* optional: center vertically */
+  margin: auto;                /* spacing between squares */
+}
+
+
+.grid_div {
+  aspect-ratio: 1/1;
+  background-color: white;
+  border: 1px solid #ddd;
+}
